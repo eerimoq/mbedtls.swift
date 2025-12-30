@@ -1,0 +1,3 @@
+[submodule "Sources/mbedtls"]
+	path = Sources/mbedtls
+	url = https://github.com/eerimoq/mbedtls.git
